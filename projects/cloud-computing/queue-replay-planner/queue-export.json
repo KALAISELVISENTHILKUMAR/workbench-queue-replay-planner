@@ -1,0 +1,11 @@
+{
+ "Records":[
+   {"eventSource":"aws:sqs","messageId":"message-01","attributes":{"ApproximateReceiveCount":"2"},"eventSourceARN":"arn:aws:sqs:us-east-1:000000000000:exported-queue"},
+   {"eventSource":"aws:sqs","messageId":"message-02","attributes":{"ApproximateReceiveCount":"1"},"eventSourceARN":"arn:aws:sqs:us-east-1:000000000000:exported-queue"},
+   {"eventSource":"aws:sqs","messageId":"message-03","attributes":{"ApproximateReceiveCount":"1"},"eventSourceARN":"arn:aws:sqs:us-east-1:000000000000:exported-queue"}
+ ],
+ "failures":[
+  {"id":"message-01","at_epoch_s":1000,"status":"retryable","attempts":2},
+  {"id":"message-02","at_epoch_s":1000,"status":"completed","attempts":1}
+ ]
+}
